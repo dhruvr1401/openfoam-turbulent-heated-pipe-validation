@@ -35,6 +35,17 @@ Steady-state RANS CFD validation of turbulent forced convection inside a smooth 
 ### 3. Fully Developed Radial Velocity & Temperature Profiles ($x/D = 32$)
 ![Developed Radial Profiles](images/plot3_radial_profiles_x1p6.png)
 
+## Flow & Thermal Field Visuals (ParaView)
+
+### Near-Wall Boundary Layer Mesh (True Scale)
+![Wall Boundary Layer Mesh](images/01_mesh_wall_zoom.png)
+
+### Velocity Magnitude Contour (Y-Axis Scaled 15x for Clarity)
+![Velocity Contour](images/02_velocity_contour.png)
+
+### Static Temperature Contour (Y-Axis Scaled 15x for Clarity)
+![Temperature Contour](images/03_temperature_contour.png)
+
 ## How to Reproduce
 
 ```bash
