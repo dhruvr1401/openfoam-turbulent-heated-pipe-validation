@@ -1,0 +1,25 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      sampleRadial;
+}
+
+type                sets;
+libs                (sampling);
+interpolationScheme cellPoint;
+setFormat           csv;
+fields              (U T);
+
+sets
+(
+    radial_x1p6
+    {
+        type    uniform;
+        axis    y;
+        start   (1.6 0.00001 0);
+        end     (1.6 0.02497 0);
+        nPoints 500;
+    }
+);

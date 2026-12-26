@@ -1,0 +1,23 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      sampleWall;
+}
+
+type                surfaces;
+libs                (sampling);
+surfaceFormat       raw;
+interpolationScheme cellPoint;
+fields              (T p_rgh wallShearStress);
+
+surfaces
+(
+    wall_data
+    {
+        type        patch;
+        patches     (wall);
+        interpolate false;
+    }
+);
